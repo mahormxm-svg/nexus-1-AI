@@ -1,7 +1,11 @@
+
 name: Build NEXUS 1 APK
 
 on:
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build-android:
@@ -12,9 +16,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Build with Buildozer
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build NEXUS APK
         uses: ArtemSBulgakov/buildozer-action@v1
-        id: buildozer
         with:
           workdir: .
           buildozer_version: stable
@@ -23,4 +32,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: NEXUS-1-APK
-          path: ${{ steps.buildozer.outputs.filename }}
+          path: bin/*.apk
+          if-no-files-found: error
