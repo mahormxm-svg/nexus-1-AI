@@ -1,0 +1,47 @@
+
+# NEXUS 1
+
+**NEXUS 1 – Offline Persian Personal Assistant**
+
+NEXUS is an offline personal assistant designed to run on Android devices using Python and Kivy.
+
+## Project Goals
+
+- Persian and English conversation
+- Offline operation
+- Local knowledge database
+- Local conversation history
+- Learning new information
+- Mathematical calculations
+- Lightweight Android interface
+- Local data storage
+
+## Technology
+
+- Python
+- Kivy
+- SQLite
+- Arabic text processing
+- Android
+
+## Version
+
+1.0.0
+
+## Platform
+
+Android
+
+## Privacy
+
+NEXUS is designed to store its local data on the user's device.
+
+No online AI service is required by the core application.
+
+## Development
+
+This project is under active development.
+
+## License
+
+See the LICENSE file.
